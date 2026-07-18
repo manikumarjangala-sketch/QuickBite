@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickBite - Fast Food Delivery</title>
+
+  <!-- Meta Tags -->
+  <meta name="description" content="QuickBite delivers delicious food from top restaurants with fast delivery, live tracking and secure payments.">
+  <meta name="keywords" content="food delivery, restaurants, pizza, burger, online food">
+
+  <!-- Favicon -->
+  <link rel="icon" href="burger.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navbar with toggle -->
+  <nav class="navbar glass-nav">
+    <div class="logo">
+      <i class="fa-solid fa-burger"></i>
+      <span>QuickBite</span>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Restaurants</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="login-btn">Login</button>
+        <button class="signup-btn">Sign Up</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero reveal">
+    <div class="hero-left">
+      <span class="offer-tag">🎉 Flat 40% OFF on First Order</span>
+
+      <h1>
+        Delicious Food
+        <span>Delivered Fast</span>
+        To Your Doorstep
+      </h1>
+
+      <p>
+        Order from the best restaurants in your city with lightning-fast
+        delivery, live order tracking, secure online payments, and
+        24/7 customer support.
+      </p>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <select>
+          <option>Your Location</option>
+          <option>Hyderabad</option>
+          <option>Vijayawada</option>
+          <option>Visakhapatnam</option>
+        </select>
+        <input type="text" placeholder="Search Pizza, Burger, Biryani...">
+        <button>🔍 Search</button>
+      </div>
+
+      <!-- Feature Badges -->
+      <div class="hero-badges">
+        <div class="badge">🚚 Free Delivery</div>
+        <div class="badge">⏱️ 30 Min Delivery</div>
+        <div class="badge">⭐ 4.9 Rating</div>
+        <div class="badge">💳 Secure Payment</div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="hero-buttons">
+        <button class="primary-btn">Order Now</button>
+        <button class="secondary-btn">View Menu</button>
+      </div>
+
+      <!-- Statistics -->
+      <div class="stats">
+        <div class="stat-box">
+          <h2>500+</h2>
+          <p>Restaurants</p>
+        </div>
+        <div class="stat-box">
+          <h2>30K+</h2>
+          <p>Happy Customers</p>
+        </div>
+        <div class="stat-box">
+          <h2>50K+</h2>
+          <p>Orders Delivered</p>
+        </div>
+        <div class="stat-box">
+          <h2>24/7</h2>
+          <p>Support</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- Floating Offer Card -->
+      <div class="offer-card">
+        <div class="offer-icon">🔥</div>
+        <div>
+          <h3>Special Offer</h3>
+          <p>Get <strong>40% OFF</strong> on your first order</p>
+        </div>
+        <button>Claim Now</button>
+      </div>
+
+      <!-- Delivery Features -->
+      <div class="feature-box">
+        <div class="feature-item">
+          <span>🚚</span>
+          <div>
+            <h4>Fast Delivery</h4>
+            <p>Delivered within 30 minutes</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <span>📍</span>
+          <div>
+            <h4>Live Tracking</h4>
+            <p>Track your order in real-time</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <span>💳</span>
+          <div>
+            <h4>Secure Payment</h4>
+            <p>100% safe online payment</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Food Image -->
+      <div class="hero-image">
+        <span class="rating">⭐ 4.9 Rating</span>
+        <img src="main.jpg" alt="Delicious Pizza" loading="lazy">
+      </div>
+
+      <!-- Floating Delivery Badge -->
+      <div class="delivery-status">
+        條 Delivery Partner Nearby
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="how-it-works reveal">
+    <div class="section-header">
+      <span class="section-tag">🚀 Easy Process</span>
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-subtitle">Order your favorite food in just a few simple steps</p>
+    </div>
+
+    <div class="steps">
+      <!-- Step 1 -->
+      <div class="step">
+        <div class="step-number">01</div>
+        <div class="step-image">
+          <img src="ChooseFood.jpeg" alt="Choose Food" loading="lazy">
+        </div>
+        <div class="step-content">
+          <h3>Choose Food</h3>
+          <p>Browse hundreds of restaurants and discover delicious cuisines near you.</p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step">
+        <div class="step-number">02</div>
+        <div class="step-image">
+          <img src="AddtoCart.jpeg" alt="Add Food To Cart" loading="lazy">
+        </div>
+        <div class="step-content">
+          <h3>Add To Cart</h3>
+          <p>Select your favorite dishes and customize your perfect meal.</p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step">
+        <div class="step-number">03</div>
+        <div class="step-image">
+          <img src="SecurePayment.jpeg" alt="Secure Payment" loading="lazy">
+        </div>
+        <div class="step-content">
+          <h3>Secure Payment</h3>
+          <p>Pay safely with UPI, cards, wallets, and online banking.</p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="step">
+        <div class="step-number">04</div>
+        <div class="step-image">
+          <img src="LiveTracking.avif" alt="Live Tracking" loading="lazy">
+        </div>
+        <div class="step-content">
+          <h3>Live Tracking</h3>
+          <p>Follow your delivery partner with real-time GPS tracking.</p>
+        </div>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="step">
+        <div class="step-number">05</div>
+        <div class="step-image">
+          <img src="LiveChat.jpeg" alt="Live Chat" loading="lazy">
+        </div>
+        <div class="step-content">
+          <h3>Live Chat</h3>
+          <p>Get instant help from delivery partners and support team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Categories -->
+  <section class="categories reveal">
+    <div class="section-header">
+      <span class="section-tag">🍽️ Explore Menu</span>
+      <h2 class="section-title">Featured Categories</h2>
+      <p class="section-subtitle">Explore popular cuisines loved by thousands of customers</p>
+    </div>
+
+    <div class="category-grid">
+      <!-- Pizza -->
+      <div class="category-card">
+        <div class="category-img">
+          <img src="pizza.avif" alt="Pizza" loading="lazy">
+          <span class="popular">🔥 Popular</span>
+        </div>
+        <div class="category-content">
+          <h3>Pizza</h3>
+          <p>Cheesy & freshly baked</p>
+          <div class="rating">⭐ 4.8</div>
+        </div>
+      </div>
+
+      <!-- Burger -->
+      <div class="category-card">
+        <div class="category-img">
+          <img src="Burgers.jpeg" alt="Burger" loading="lazy">
+          <span class="popular">🔥 Trending</span>
+        </div>
+        <div class="category-content">
+          <h3>Burgers</h3>
+          <p>Juicy premium burgers</p>
+          <div class="rating">⭐ 4.7</div>
+        </div>
+      </div>
+
+      <!-- Sushi -->
+      <div class="category-card">
+        <div class="category-img">
+          <img src="Sushi.jpeg" alt="Sushi" loading="lazy">
+        </div>
+        <div class="category-content">
+          <h3>Sushi</h3>
+          <p>Fresh Japanese cuisine</p>
+          <div class="rating">⭐ 4.9</div>
+        </div>
+      </div>
+
+      <!-- Tacos -->
+      <div class="category-card">
+        <div class="category-img">
+          <img src="Tacos.jpeg" alt="Tacos" loading="lazy">
+        </div>
+        <div class="category-content">
+          <h3>Tacos</h3>
+          <p>Mexican spicy flavors</p>
+          <div class="rating">⭐ 4.6</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Restaurants -->
+  <section class="restaurants reveal">
+    <div class="section-header">
+      <span class="section-tag">🍴 Top Restaurants</span>
+      <h2 class="section-title">Popular Restaurants</h2>
+      <p class="section-subtitle">Discover the best-rated restaurants near you</p>
+    </div>
+
+    <div class="restaurant-grid">
+      <!-- Restaurant Card 1 -->
+      <div class="restaurant-card">
+        <div class="restaurant-img">
+          <img src="BurgerKing.jpg" alt="Burger King" loading="lazy">
+          <span class="discount">40% OFF</span>
+          <button class="favorite">♥</button>
+        </div>
+        <div class="restaurant-info">
+          <div class="restaurant-title">
+            <h3>Burger King</h3>
+            <span class="rating">⭐ 4.5</span>
+          </div>
+          <p>🍔 American • Fast Food</p>
+          <div class="restaurant-meta">
+            <span>🚚 25 min</span>
+            <span>💰 ₹200 for two</span>
+          </div>
+          <button class="order-btn">Order Now</button>
+        </div>
+      </div>
+
+      <!-- Restaurant Card 2 -->
+      <div class="restaurant-card">
+        <div class="restaurant-img">
+          <img src="PizzaHut.jpg" alt="Pizza Hut" loading="lazy">
+          <span class="discount">30% OFF</span>
+          <button class="favorite">♥</button>
+        </div>
+        <div class="restaurant-info">
+          <div class="restaurant-title">
+            <h3>Pizza Hut</h3>
+            <span class="rating">⭐ 4.3</span>
+          </div>
+          <p>🍕 Italian • Pizza</p>
+          <div class="restaurant-meta">
+            <span>🚚 30 min</span>
+            <span>💰 ₹350 for two</span>
+          </div>
+          <button class="order-btn">Order Now</button>
+        </div>
+      </div>
+
+      <!-- Restaurant Card 3 -->
+      <div class="restaurant-card">
+        <div class="restaurant-img">
+          <img src="SushiMaster.jpg" alt="Sushi Master" loading="lazy">
+          <span class="discount">20% OFF</span>
+          <button class="favorite">♥</button>
+        </div>
+        <div class="restaurant-info">
+          <div class="restaurant-title">
+            <h3>Sushi Master</h3>
+            <span class="rating">⭐ 4.8</span>
+          </div>
+          <p>🍣 Japanese • Sushi</p>
+          <div class="restaurant-meta">
+            <span>🚚 20 min</span>
+            <span>💰 ₹500 for two</span>
+          </div>
+          <button class="order-btn">Order Now</button>
+        </div>
+      </div>
+
+      <!-- [Add remaining cards here if needed using the same template] -->
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials reveal">
+    <div class="section-header">
+      <span class="section-tag">❤️ Customer Reviews</span>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="section-subtitle">Real experiences from thousands of happy food lovers</p>
+    </div>
+
+    <div class="testimonial-grid">
+      <!-- Review Card 1 -->
+      <div class="testimonial-card">
+        <div class="quote">“</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>QuickBite is a game changer! The tracking feature is super accurate, and food always arrives fresh and hot.</p>
+        <div class="customer">
+          <div class="customer-img">
+            <img src="34.jpg" alt="John Doe" loading="lazy">
+          </div>
+          <div class="customer-info">
+            <h4>John Doe</h4>
+            <span>Food Blogger</span>
+            <small>✔ Verified Customer</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Card 2 -->
+      <div class="testimonial-card">
+        <div class="quote">“</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>I love the live chat support. My delayed order was solved instantly. Amazing customer service!</p>
+        <div class="customer">
+          <div class="customer-img">
+            <img src="32.jpg" alt="Alice Smith" loading="lazy">
+          </div>
+          <div class="customer-info">
+            <h4>Alice Smith</h4>
+            <span>Regular Customer</span>
+            <small>✔ Verified Customer</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Card 3 -->
+      <div class="testimonial-card">
+        <div class="quote">“</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>Great restaurant collection, amazing discounts, and very fast delivery. Highly recommended!</p>
+        <div class="customer">
+          <div class="customer-img">
+            <img src="33.jpg" alt="Mike K" loading="lazy">
+          </div>
+          <div class="customer-info">
+            <h4>Mike K.</h4>
+            <span>Food Lover</span>
+            <small>✔ Verified Customer</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enhanced Download App Section -->
+  <section class="download reveal">
+    <div class="section-header">
+      <span class="section-tag">📱 Mobile Experience</span>
+      <h2 class="section-title">Download Our App</h2>
+      <p class="section-subtitle">Get 20% OFF on your first order through the app</p>
+    </div>
+
+    <div class="download-content">
+      <!-- Phone Mockup -->
+      <div class="phone-container">
+        <span class="offer-badge">🎉 20% OFF</span>
+        <div class="phone-mockup">
+          <img src="QuickBiteMobileApp.jpg" alt="QuickBite Mobile App" loading="lazy">
+        </div>
+      </div>
+
+      <!-- App Information -->
+      <div class="app-info">
+        <h3>QuickBite Mobile App</h3>
+        <p>Order delicious food anytime, anywhere. Enjoy faster delivery, exclusive offers, and a seamless food ordering experience.</p>
+
+        <div class="app-rating">
+          ⭐ 4.9 Rating <span>100K+ Downloads</span>
+        </div>
+
+        <div class="app-features">
+          <div class="app-feature">🚚 <span>Live Order Tracking</span></div>
+          <div class="app-feature">🎁 <span>Exclusive App Offers</span></div>
+          <div class="app-feature">🔄 <span>One Click Reorder</span></div>
+          <div class="app-feature">💬 <span>24/7 Chat Support</span></div>
+          <div class="app-feature">🔒 <span>Secure Payments</span></div>
+          <div class="app-feature">⭐ <span>Restaurant Reviews</span></div>
+        </div>
+
+        <!-- Download Buttons -->
+        <div class="download-buttons">
+          <button class="app-btn"><span></span> App Store</button>
+          <button class="app-btn"><span>▶</span> Google Play</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Wrapper Section (Fixed unclosed syntax error quote) -->
+  <section class="footer reveal">
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <h2>🍔 Quick<span>Bite</span></h2>
+          <p>Fast, fresh, and delicious food delivered from your favorite restaurants directly to your doorstep.</p>
+          <div class="social-icons">
+            <a href="#">f</a>
+            <a href="#">◎</a>
+            <a href="#">X</a>
+            <a href="#">▶</a>
+          </div>
+        </div>
+
+        <!-- Company Links -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Partner With Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Support Links -->
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Safety</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Links -->
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>📧 support@quickbite.com</li>
+            <li>📞 +91 96664 78967</li>
+            <li>📍 India</li>
+          </ul>
+        </div>
+
+        <!-- Download App Column -->
+        <div class="footer-download">
+          <h4>Download App</h4>
+          <p>Order faster with our mobile app</p>
+          <button> App Store</button>
+          <button>▶ Google Play</button>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="footer-bottom">
+        <p>© 2026 QuickBite. All Rights Reserved.</p>
+        <div>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <!-- JavaScript Toggle Logic -->
+  <script src="script.js"></script>
+</body>
+
+</html>
